@@ -201,10 +201,6 @@ public class NumberTriangle {
       // prints the contents of the file when you run it.
       System.out.println(line);
 
-      // TODO: process the line. Splitting it on spaces gives you the numbers in
-      //       this row; make a NumberTriangle for each one, then wire this row up
-      //       as the children of the previous row. Remember the aliasing: the
-      //       right child of one node is the left child of the next node over.
       // First, I am going to check if the previous row is empty, if that is the case this is the top
       if (prev_row == null){
         top = new NumberTriangle(Integer.parseInt(line));
